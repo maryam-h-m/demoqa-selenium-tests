@@ -1,19 +1,20 @@
 package com.github.maryam_h_m.demoqa.tests.smoke;
 
 import com.github.maryam_h_m.demoqa.base.BaseTest;
+import com.github.maryam_h_m.demoqa.pages.HomePage;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
 public class HomePageSmokeTest extends BaseTest {
 
-    private static final String URL = "https://demoqa.com/";
     @Test
     public void shouldDisplayCorrectHomePageUrl() {
 
-        driver.get(URL);
+        HomePage homePage = new HomePage(driver);
+        homePage.open();
 
         String currentUrl = driver.getCurrentUrl();
 
-        Assert.assertEquals(currentUrl, URL);
+        Assert.assertEquals(currentUrl, "https://demoqa.com/");
     }
 }
