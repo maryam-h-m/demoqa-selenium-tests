@@ -1,6 +1,8 @@
 package com.github.maryam_h_m.demoqa.base;
 
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
 
 public abstract class BasePage {
 
@@ -8,5 +10,11 @@ public abstract class BasePage {
 
     public BasePage(WebDriver driver) {
         this.driver = driver;
+    }
+
+    protected void setField(By fieldLocator, String text) {
+        WebElement element = driver.findElement(fieldLocator);
+        element.clear();
+        element.sendKeys(text);
     }
 }

@@ -50,13 +50,5 @@ public class TextBoxPage extends BasePage {
         return driver.findElement(emailOutput).getText();
     }
 
-    // --- Private Helpers ---
-
-    private void setField (By fieldLocator, String text) {
-        WebElement element = driver.findElement(fieldLocator);
-        element.clear();
-        element.sendKeys(text);
-    }
-
 }
 
