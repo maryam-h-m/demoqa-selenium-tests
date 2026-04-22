@@ -17,4 +17,12 @@ public abstract class BasePage {
         element.clear();
         element.sendKeys(text);
     }
+
+    protected String getText(By locator) {
+        return driver.findElement(locator).getText();
+    }
+
+    protected void click(By locator) {
+        driver.findElement(locator).click();
+    }
 }

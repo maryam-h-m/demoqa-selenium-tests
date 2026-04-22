@@ -38,16 +38,16 @@ public class TextBoxPage extends BasePage {
     }
 
     public TextBoxPage submit(){
-        driver.findElement(submitButton).click();
+        click(submitButton);
         return this;
     }
 
     public String getNameOutput(){
-        return driver.findElement(nameOutput).getText();
+        return getText(nameOutput);
     }
 
     public String getEmailOutput(){
-        return driver.findElement(emailOutput).getText();
+        return getText(emailOutput);
     }
 
 }
