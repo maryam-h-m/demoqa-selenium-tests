@@ -3,7 +3,6 @@ package com.github.maryam_h_m.demoqa.pages;
 import com.github.maryam_h_m.demoqa.base.BasePage;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
 
 public class TextBoxPage extends BasePage {
 
